@@ -2,6 +2,8 @@
 
 An unofficial concept website for Bollywood Boutique, an occasion-wear showroom at 17 Hampden Lane, Colombo 6. It was made as a pitch to the owners and is not their official site. The page is set to noindex.
 
+Live preview: https://mubarak-d.github.io/BB/
+
 ## What it does
 
 - Collection: eight numbered pieces from their Facebook posts, filtered by type. Open one for a closer look, or keep the ones you like.
